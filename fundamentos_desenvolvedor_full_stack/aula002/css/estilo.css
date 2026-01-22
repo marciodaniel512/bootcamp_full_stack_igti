@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+img{
+    width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+th, tr, td{
+    border: 1px solid black;
+}
